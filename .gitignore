@@ -3,3 +3,11 @@ node_modules
 .env
 
 /src/generated/prisma
+
+# Local environment and build files
+.env
+.env.*
+!.env.example
+.next/
+node_modules/
+tsconfig.tsbuildinfo
